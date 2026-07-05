@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | Soundarya Textiles</title>
+    <meta name="description" content="Complete your premium order with customer details and UPI checkout." />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  </head>
+  <body data-page="checkout">
+    <header class="header"><div class="container"><nav class="nav"><a href="index.html" class="brand">SOUNDARYA <span>TEXTILES</span></a></nav></div></header>
+    <main class="container section main-grid">
+      <section class="panel">
+        <h1>Checkout</h1>
+        <form id="checkoutForm" class="form-grid">
+          <input class="input" name="name" placeholder="Full name" required />
+          <input class="input" name="phone" placeholder="Phone" required />
+          <input class="input" name="email" placeholder="Email" required />
+          <input class="input" name="address" placeholder="Address" required />
+          <input class="input" name="pincode" placeholder="PIN code" required />
+          <textarea class="input" name="notes" placeholder="Delivery notes"></textarea>
+          <button class="primary-btn" type="submit">Continue to Payment</button>
+        </form>
+      </section>
+      <aside class="panel"><h2>Order Summary</h2><div id="checkoutSummary"></div></aside>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "title": "Premium Georgette Three Piece Set",
+    "slug": "premium-georgette-three-piece-set",
+    "category": "Festive Wear",
+    "material": "Georgette",
+    "price": 1499,
+    "salePrice": 1198,
+    "discount": 20,
+    "description": "An opulent three-piece set crafted for evening celebrations with lightweight georgette and embroidered detailing.",
+    "rating": 4.8,
+    "reviews": 128,
+    "sku": "ST-GEO-001",
+    "barcode": "8901234567890",
+    "stockStatus": "In Stock",
+    "collection": "Luxury Edit",
+    "tags": ["New", "Bestseller", "Festive"],
+    "images": [
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "video": "https://www.youtube.com/embed/ScMzIvxBSi4",
+    "variants": [
+      {"name": "Black", "hex": "#111111", "images": ["https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"], "inventory": {"XS": 5, "S": 9, "M": 12, "L": 7, "XL": 4}},
+      {"name": "Maroon", "hex": "#7a1832", "images": ["https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"], "inventory": {"XS": 2, "S": 0, "M": 10, "L": 8, "XL": 3}}
+    ],
+    "isNew": true,
+    "isSale": true,
+    "isLimited": false
+  },
+  {
+    "id": 2,
+    "title": "Linen Mandarin Collar Shirt",
+    "slug": "linen-mandarin-collar-shirt",
+    "category": "Menswear",
+    "material": "Linen",
+    "price": 898,
+    "salePrice": 769,
+    "discount": 14,
+    "description": "A crisp linen shirt for warm evenings with a refined mandarin collar and modern cut.",
+    "rating": 4.7,
+    "reviews": 79,
+    "sku": "ST-LIN-002",
+    "barcode": "8901234567891",
+    "stockStatus": "Low Stock",
+    "collection": "Everyday Luxe",
+    "tags": ["Bestseller", "Summer"],
+    "images": [
+      "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80"
+    ],
+    "video": "https://www.youtube.com/embed/1f0D10QnFgk",
+    "variants": [
+      {"name": "White", "hex": "#f6f0e8", "images": ["https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80"], "inventory": {"M": 1, "L": 4, "XL": 6, "XXL": 2}},
+      {"name": "Blue", "hex": "#3f648b", "images": ["https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80"], "inventory": {"M": 0, "L": 0, "XL": 5, "XXL": 1}}
+    ],
+    "isNew": false,
+    "isSale": true,
+    "isLimited": true
+  },
+  {
+    "id": 3,
+    "title": "Semi Banarasi Saree",
+    "slug": "semi-banarasi-saree",
+    "category": "Ethnic Wear",
+    "material": "Silk",
+    "price": 1198,
+    "salePrice": 1149,
+    "discount": 4,
+    "description": "Rich silk drape with a subtle Banarasi weave for ceremonies and festive evenings.",
+    "rating": 4.9,
+    "reviews": 300,
+    "sku": "ST-SIL-003",
+    "barcode": "8901234567892",
+    "stockStatus": "In Stock",
+    "collection": "Ceremony Edit",
+    "tags": ["New", "Limited"],
+    "images": [
+      "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "video": "https://www.youtube.com/embed/8OQJ1MQp4c0",
+    "variants": [
+      {"name": "Gold", "hex": "#c49a3d", "images": ["https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=80"], "inventory": {"Free Size": 8}},
+      {"name": "Rose", "hex": "#b85772", "images": ["https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80"], "inventory": {"Free Size": 3}}
+    ],
+    "isNew": true,
+    "isSale": false,
+    "isLimited": true
+  },
+  {
+    "id": 4,
+    "title": "Crystal Drop Earrings",
+    "slug": "crystal-drop-earrings",
+    "category": "Accessories",
+    "material": "Stainless Steel",
+    "price": 1059,
+    "salePrice": 1059,
+    "discount": 0,
+    "description": "Elegant crystal drop earrings designed to elevate every evening look.",
+    "rating": 4.6,
+    "reviews": 62,
+    "sku": "ST-ACC-004",
+    "barcode": "8901234567893",
+    "stockStatus": "In Stock",
+    "collection": "Jewellery",
+    "tags": ["Accessories"],
+    "images": [
+      "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80"
+    ],
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "variants": [
+      {"name": "Gold", "hex": "#c49a3d", "images": ["https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=80"], "inventory": {"One Size": 11}},
+      {"name": "Silver", "hex": "#d6d6d6", "images": ["https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80"], "inventory": {"One Size": 4}}
+    ],
+    "isNew": false,
+    "isSale": false,
+    "isLimited": false
+  }
+]

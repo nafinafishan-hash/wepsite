@@ -1,0 +1,9 @@
+{
+  "name": "Soundarya Textiles",
+  "short_name": "Soundarya",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f5ef",
+  "theme_color": "#111111",
+  "icons": [{"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

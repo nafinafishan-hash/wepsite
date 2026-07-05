@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment | Soundarya Textiles</title>
+    <meta name="description" content="Pay securely using UPI with automatic QR generation." />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  </head>
+  <body data-page="payment">
+    <header class="header"><div class="container"><nav class="nav"><a href="index.html" class="brand">SOUNDARYA <span>TEXTILES</span></a></nav></div></header>
+    <main class="container section">
+      <div class="grid grid-2">
+        <section class="panel"><div id="paymentSummary"></div><div class="qr-card"><img id="qrImage" alt="UPI QR code" /><p>UPI ID: 9526291329@ybl</p><p>Merchant: Soundarya Textiles</p><p id="upiValue"></p><a id="upiLink" class="primary-btn" href="#">Pay Now</a></div></section>
+        <section class="panel"><h2>Finish payment</h2><p>Scan the QR or click pay now using any UPI app like Google Pay, PhonePe, Paytm, BHIM, or Amazon Pay.</p><button class="primary-btn" id="payNow">Open UPI App</button><p style="margin-top:1rem">After payment, upload a screenshot for verification.</p><input class="input" type="file" /></section>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

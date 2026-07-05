@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Custom Payment | Soundarya Textiles</title>
+    <meta name="description" content="Create instant custom UPI payments for any amount and reason." />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  </head>
+  <body data-page="custom-payment">
+    <header class="header"><div class="container"><nav class="nav"><a href="index.html" class="brand">SOUNDARYA <span>TEXTILES</span></a></nav></div></header>
+    <main class="container section">
+      <div class="grid grid-2">
+        <section class="panel">
+          <h1>Custom Payment</h1>
+          <form id="customPaymentForm" class="form-grid">
+            <input class="input" id="customName" placeholder="Customer name" />
+            <input class="input" id="customPhone" placeholder="Phone" />
+            <input class="input" id="customAmount" type="number" placeholder="Amount" />
+            <input class="input" id="customReason" placeholder="Reason" />
+            <button class="primary-btn" type="submit">Refresh QR</button>
+          </form>
+        </section>
+        <section class="panel"><div id="customSummary"></div><div class="qr-card"><img id="customQr" alt="Custom UPI QR code" /><a id="customPay" class="primary-btn" href="#">Pay Now</a></div></section>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

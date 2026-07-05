@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soundarya Textiles | Luxury Fashion Store</title>
+    <meta name="description" content="Premium fashion and textile collections for modern wardrobes, crafted with luxury finishes and elevated essentials." />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta property="og:title" content="Soundarya Textiles" />
+    <meta property="og:description" content="Luxury fashion store with premium collections and fast checkout." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#111111" />
+  </head>
+  <body data-page="home">
+    <div class="announcement-bar">Free shipping on orders above ₹2,000 · Premium textile collections now available</div>
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <a href="index.html" class="brand">SOUNDARYA <span>TEXTILES</span></a>
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="categories.html">Categories</a>
+            <a href="offers.html">Offers</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="nav-actions">
+            <a class="icon-btn hide-mobile" href="search.html">🔍</a>
+            <a class="icon-btn hide-mobile" href="wishlist.html">♡</a>
+            <a class="icon-btn badge" data-badge href="cart.html">🛍️</a>
+          </div>
+        </nav>
+        <div class="mobile-nav">
+          <a href="shop.html">Shop</a>
+          <a href="categories.html">Categories</a>
+          <a href="cart.html">Cart</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="container hero">
+        <div>
+          <p class="pill">New Season · Premium Essentials</p>
+          <h1>Elevated style for modern celebrations.</h1>
+          <p>Discover luxury fabrics, refined silhouettes, and handcrafted finishes designed for everyday glamour.</p>
+          <div class="stack" style="display:flex;gap:1rem;flex-wrap:wrap">
+            <a class="primary-btn" href="shop.html">Shop New Arrivals</a>
+            <a class="ghost-btn" href="about.html">About Soundarya</a>
+          </div>
+        </div>
+        <div class="hero-card hero-visual">
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=80" alt="Luxury textile fashion display" />
+        </div>
+      </section>
+
+      <section class="container section">
+        <div class="section-title">
+          <h2>Featured Picks</h2>
+          <a href="shop.html">View All</a>
+        </div>
+        <div class="grid grid-4" data-featured></div>
+      </section>
+
+      <section class="container section">
+        <div class="grid grid-3">
+          <div class="panel">
+            <h3>Curated Collections</h3>
+            <p>From festive wear to everyday luxe, every collection balances comfort with premium finish.</p>
+          </div>
+          <div class="panel">
+            <h3>Fast Checkout</h3>
+            <p>UPI payment, instant QR checkout, and secure order tracking with zero friction.</p>
+          </div>
+          <div class="panel">
+            <h3>Mobile First</h3>
+            <p>Designed for quick browsing on small screens with smooth performance and rich visuals.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="container section">
+        <div class="section-title">
+          <h2>Shop by category</h2>
+          <a href="categories.html">Explore</a>
+        </div>
+        <div class="grid grid-4">
+          <div class="panel"><h3>Festive Wear</h3><p>Opulent drapes and statement sets.</p></div>
+          <div class="panel"><h3>Menswear</h3><p>Tailored staples in breathable fabrics.</p></div>
+          <div class="panel"><h3>Ethnic Wear</h3><p>Traditional craftsmanship with a modern edge.</p></div>
+          <div class="panel"><h3>Accessories</h3><p>Elegant finishes for every occasion.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container grid">
+        <div>
+          <h3>Soundarya Textiles</h3>
+          <p>Luxury fashion and premium textiles rooted in craftsmanship and comfort.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <p><a href="privacy.html">Privacy Policy</a><br><a href="shipping.html">Shipping Policy</a><br><a href="terms.html">Terms & Conditions</a></p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Annamanada, Kerala<br>+91 9947004051</p>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <p><a href="https://www.instagram.com/soundarya_textiles_annamanada/" target="_blank">Instagram</a><br><a href="https://www.facebook.com/soundaryatextiles99" target="_blank">Facebook</a><br><a href="https://www.youtube.com/@soundarya_textiles" target="_blank">YouTube</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <a class="primary-btn floating-btn" href="cart.html">Cart</a>
+    <div class="admin-modal" id="adminModal">
+      <div class="admin-panel">
+        <h2>Admin Dashboard</h2>
+        <div id="adminDashboard"></div>
+        <div class="panel" style="margin-top:1rem">
+          <h3>Import Products</h3>
+          <p>Upload a CSV, Excel, JSON, or Wix export file to map products into the storefront.</p>
+          <input class="input" type="file" accept=".csv,.json,.xlsx,.xls" />
+          <button class="ghost-btn" style="margin-top:.75rem">Import Data</button>
+        </div>
+        <h3>Products</h3>
+        <table class="table"><thead><tr><th>Name</th><th>Category</th><th>Status</th><th>Action</th></tr></thead><tbody id="productsTable"></tbody></table>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
